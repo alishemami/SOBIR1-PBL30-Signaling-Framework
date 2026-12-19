@@ -32,8 +32,6 @@ Architecture: extracellular LRR -> transmembrane helix -> cytoplasmic kinase
 - Per-residue pLDDT: high/very-high confidence in the LRR solenoid and the
   kinase core; low confidence in terminal and linker segments (flexible or
   disordered).
-- Average pLDDT quoted from the entry summary: ~81.06 (to be re-verified;
-  see docs/curation_notes.md).
 - CATH domains on the model: LRR solenoid 3.80.10.10; kinase N-lobe
   3.30.200.200; kinase C-lobe 1.10.510.10.
 
