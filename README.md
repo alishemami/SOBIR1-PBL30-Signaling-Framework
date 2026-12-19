@@ -3,6 +3,11 @@
 
 > **Status:** Work in progress. All protein–protein interaction models in this repository are computational predictions (putative) and require experimental validation.
 
+## In simple words
+SOBIR1 and PBL30 are two kinases in the plant immune system. SOBIR1 sits in the cell membrane and passes the signal from receptors that cannot signal by themselves. PBL30 is inside the cell and carries the signal further. The same two proteins also work in floral organ abscission, and I wanted to understand how one module can do two jobs.
+
+I made AlphaFold models of the two proteins together and compared the interface in five models. The interface is almost the same in PBL30, PBL31 and PBL32, so it probably cannot explain why PBL30 is special. The part that is different is the tail at the end of PBL30. My hypothesis is that the tail recruits abscission partners. The clearest test is to put the PBL30 tail on PBL31 and see if abscission comes with it. This is computational work only. I have not tested it in the laboratory.
+
 ## Background
 
 Leucine-rich repeat receptor-like proteins (LRR-RLPs) lack cytoplasmic kinase domains and depend on the adaptor kinase **SOBIR1**, an atypical single-pass LRR receptor-like kinase (RLK; UniProt Q9SKB2), for stability and signaling. **PBL30** (CAST AWAY/CST; UniProt P27450) is a membrane-anchored receptor-like cytoplasmic kinase (RLCK) of the PBS1-like (BIK1/PBL) family (VII-7 clade together with PBL31 and PBL32), tethered to the inner plasma-membrane leaflet by N-myristoylation (Gly2) and S-palmitoylation (Cys4).
@@ -43,7 +48,7 @@ Both kinases contribute to pattern-triggered immunity downstream of LRR-RLPs (e.
 - Translated this into a concrete mutant panel — truncations, a tail-swap chimera, and phospho-null/mimetic controls — designed so that each construct isolates one part of the model (`docs/mutant_design.md`). The decisive test is grafting the PBL30 tail onto PBL31: if that's sufficient to confer abscission behavior, the tail-sequence hypothesis holds.
 
 ## Next steps
-- Internal QC before this goes into any external submission: a few citations and details still need re-checking (see `docs/curation_notes.md`) — e.g. the primary source for PBL30/PBL31–SOBIR1 association, current VII-7 clade nomenclature, and the quoted AlphaFold DB average pLDDT for SOBIR1.
+- Check a few citations and details against primary sources, including the PBL30/PBL31–SOBIR1 association and current RLCK nomenclature.
 - Everything above is computational. The actual test of the model is wet-lab: expressing the Phase 4 constructs in a `pbl30 pbl31 pbl2` background and scoring immunity (ROS/ethylene, bacterial growth) and abscission (floral organ shedding) separately, as laid out in `docs/mutant_design.md`.
 
 ## Limitations

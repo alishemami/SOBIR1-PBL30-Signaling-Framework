@@ -36,7 +36,7 @@ to remove functional redundancy (Huang et al. 2024).
 ## Key logic
 - Constructs 5-7 test the tail-sequence code. Construct 7 is decisive:
   if grafting the PBL30 tail onto PBL31 CONFERS abscission, the tail
-  sequence alone is sufficient = the dual-role code is cracked.
+  sequence alone is sufficient, which would support the tail-sequence hypothesis.
 - Construct 5 vs 3 separates "tail function" from "catalysis": dC keeps
   catalysis (immunity intact) but loses abscission.
 - Constructs 8-9 test the immunity arm independently of the tail.
@@ -47,7 +47,7 @@ to remove functional redundancy (Huang et al. 2024).
 - dC: immunity OK + abscission lost + binding OK  => tail = abscission module
 - swap7: abscission GAINED on PBL31 body         => tail sequence sufficient
 - T253A: immunity lost + abscission OK           => interface phospho = immunity arm
-- Together: two physically and genetically separable arms = dual-role solved
+- Together, this would support two physically and genetically separable arms.
 
 ## Wet-lab feasibility notes
 - dC and swaps are simple cloning (restriction/Gibson at tail boundary ~375).
